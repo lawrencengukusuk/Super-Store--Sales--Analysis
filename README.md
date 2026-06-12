@@ -1,6 +1,6 @@
 
 ## Author: Lawrence Ngukusuk
-## Daet: June,2026
+## Date: June,2026
 # Superstore Sales & Profitability Analysis
 
 A comprehensive data analysis of the Superstore dataset exploring sales trends, profitability drivers, regional performance, and customer retention strategies.
